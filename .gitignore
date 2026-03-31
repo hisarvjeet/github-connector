@@ -21,3 +21,6 @@ logs/
 
 # Java
 *.class
+
+.env
+application-dev.yml
