@@ -1,0 +1,23 @@
+# Maven
+target/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+
+# Env
+.env
+
+# Logs
+logs/
+
+# Mac/Linux temp
+*.swp
+
+# Java
+*.class
